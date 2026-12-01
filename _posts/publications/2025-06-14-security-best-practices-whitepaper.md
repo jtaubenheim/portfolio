@@ -5,7 +5,7 @@ date: 2025-06-14
 toc: true
 toc_sticky: true
 categories:
-  - whitepapers
+  - publications
 tags:
   - Security
   - Best-Practices

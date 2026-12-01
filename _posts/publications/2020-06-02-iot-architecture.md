@@ -3,7 +3,7 @@ title: "IoT Platform Functional Architecture Graphic"
 excerpt_separator: "<!--more-->"
 date: 2020-06-02
 categories:
-  - thought_leadership
+  - publications
 tags:
   - IoT
   - Edge Computing

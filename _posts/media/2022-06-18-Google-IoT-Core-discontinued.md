@@ -3,7 +3,7 @@ title: "Google IoT Core discontinued in 2023, analyst recommendations for enterp
 excerpt_separator: "<!--more-->"
 date: 2022-08-18
 categories:
-  - news
+  - media
 tags:
   - IoT
   - MachNation

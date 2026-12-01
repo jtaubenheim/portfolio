@@ -3,7 +3,7 @@ title: "The Cost-Saving Consideration Enterprise Buyers Aren't Talking About: De
 excerpt_separator: "<!--more-->"
 date: 2022-04-29
 categories:
-  - thought_leadership
+  - media
 tags:
   - IoT
   - End_User

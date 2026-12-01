@@ -3,7 +3,7 @@ title: "Three IoT platform predictions for 2021"
 excerpt_separator: "<!--more-->"
 date: 2020-12-09
 categories:
-  - thought_leadership
+  - media
 tags:
   - IoT
   - Edge Computing

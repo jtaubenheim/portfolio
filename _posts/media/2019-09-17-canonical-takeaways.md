@@ -3,7 +3,7 @@ title: "Key Takeaways from Canonical Analyst Day 2019"
 excerpt_separator: "<!--more-->"
 date: 2019-09-17
 categories:
-  - news
+  - media
 tags:
   - IoT
   - Linux

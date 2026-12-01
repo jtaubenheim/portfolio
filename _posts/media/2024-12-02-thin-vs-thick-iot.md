@@ -5,7 +5,7 @@ toc: true
 toc_sticky: true
 date: 2024-12-02
 categories:
-  - thought_leadership
+  - media
 tags:
   - IoT
   - Edge Computing

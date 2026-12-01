@@ -3,7 +3,7 @@ title: "Integrating Blockchain Technology into IoT - 3 Vendor Profiles"
 excerpt_separator: "<!--more-->"
 date: 2019-09-11
 categories:
-  - thought_leadership
+  - media
 tags:
   - IoT
   - Edge Computing

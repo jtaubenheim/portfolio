@@ -5,7 +5,7 @@ toc: true
 toc_sticky: true
 date: 2022-06-29
 categories:
-  - thought_leadership
+  - media
 tags:
   - IoT
   - Hardware

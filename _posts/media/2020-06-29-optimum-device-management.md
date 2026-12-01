@@ -9,8 +9,6 @@ categories:
 tags:
   - IoT
   - Hardware
-  - MachNation
-  - Archive
 ---
 
 **This article originally appeared on [IoTNow.com](https://www.iot-now.com/2020/07/29/104143-optimum-device-management-is-key-to-successful-iot-deployment/).**

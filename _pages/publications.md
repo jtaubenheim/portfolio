@@ -5,7 +5,7 @@ permalink: /publications/
 author_profile: true
 ---
 
-This archive consists of project deliverables and organizationally-impactful content that has been publicly distributed. For more in-depth content I urge you to reach out on any of my platforms listed. 
+This archive consists of project deliverables and organizationally-impactful content that has been publicly distributed.
 
 <div class="entries-list">
   {% for post in site.categories.publications %}

@@ -6,8 +6,6 @@ categories:
   - media
 tags:
   - IoT
-  - MachNation
-  - Archive
   - Google
 ---
 

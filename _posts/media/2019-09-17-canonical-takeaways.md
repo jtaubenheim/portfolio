@@ -9,8 +9,6 @@ tags:
   - Linux
   - Embedded Devices
   - Edge Computing
-  - MachNation
-  - Archive
 ---
 
 **This article originally appeared on [MachNation](https://web.archive.org/web/20200926220009/https://www.machnation.com/2019/09/17/key-takeaways-from-canonical-analyst-day-2019/).**

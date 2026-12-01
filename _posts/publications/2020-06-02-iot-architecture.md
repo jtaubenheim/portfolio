@@ -8,8 +8,6 @@ tags:
   - IoT
   - Edge Computing
   - Hardware
-  - MachNation
-  - Archive
 ---
 
 **This article originally appeared on MachNation.com.**

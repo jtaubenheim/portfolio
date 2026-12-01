@@ -6,9 +6,7 @@ categories:
   - media
 tags:
   - IoT
-  - End_User
-  - MachNation
-  - Archive
+  - end-user
 ---
 
 {% include figure popup=true image_path="/assets/images/machnation-enablement-header.jpg" %}

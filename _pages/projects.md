@@ -5,7 +5,7 @@ permalink: /projects/
 author_profile: true
 ---
 
-Links to various open-source projects I currently have in development. You will be directed to the main branch of the master repository here on GitHub. All projects are public and open-source, please feel free to reach out with thoughts/suggestions. I would love to hear your feedback. 
+Links to various open-source projects I currently have in development. All projects are public and open-source.
 
 <div class="entries-list">
   {% for post in site.categories.projects %}

@@ -7,9 +7,7 @@ categories:
 tags:
   - IoT
   - Edge Computing
-  - MachNation
   - Blockchain
-  - Archive
 ---
 
 **This article originally appeared on MachNation.**

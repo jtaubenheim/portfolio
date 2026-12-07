@@ -8,7 +8,6 @@ categories:
   - publications
 tags:
   - Security
-  - Best-Practices
 ---
 
 {% include figure popup=true image_path="/assets/images/sc-whitepaper.png" %}

@@ -20,6 +20,8 @@ While static `llms.txt` files give Large Language Models a top-level map of a do
 
 ## End-to-End Architecture
 
+{% include figure popup=true image_path="/assets/images/mcp-server-workflow.png" %}
+
 ```mermaid
 flowchart LR
     A[Raw .md / .mdx Docs] --> B[docs2llm CLI<br/>AST Cleaner & Chunker]
